@@ -131,8 +131,10 @@ export default function Home() {
             </p>
             <div className="text-links">
               <a href="https://arxiv.org/abs/2607.11204">Paper ↗</a>
-              <a href="https://github.com/hantingsuo/quadruped-inspection-stack">Code ↗</a>
             </div>
+            <p className="status-note">
+              Code release pending third-party dependency and redistribution review.
+            </p>
           </div>
           <figure className="project-figure">
             {/* eslint-disable-next-line @next/next/no-img-element */}
@@ -179,11 +181,9 @@ export default function Home() {
             </p>
             <p className="status-note">
               Project lead · manuscript in preparation · no author-order or
-              state-of-the-art claim yet
+              state-of-the-art claim yet · repository private during manuscript
+              preparation
             </p>
-            <div className="text-links">
-              <a href="https://github.com/hantingsuo/eeg-generalization-research">Code ↗</a>
-            </div>
           </div>
         </article>
       </section>
